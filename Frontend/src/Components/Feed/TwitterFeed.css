@@ -1,0 +1,141 @@
+/* --- Estilos para la simulación del teléfono --- */
+.phone-frame {
+  width: 100%;
+  max-width: 420px; /* Ancho de un teléfono típico */
+  height: 850px;
+  background-color: #fff;
+  border-radius: 30px;
+  border: 10px solid #111;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Oculta el desbordamiento */
+}
+
+.twitter-feed {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.feed-content {
+  flex-grow: 1;
+  overflow-y: auto; /* Permite el scroll solo en el contenido */
+}
+
+/* --- Estilos del Header --- */
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  border-bottom: 1px solid #eee;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header-icon {
+  width: 24px;
+  height: 24px;
+  fill: #1d9bf0; /* Color azul de Twitter */
+}
+
+.header-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.header-actions .icon {
+  width: 22px;
+  height: 22px;
+  fill: #0f1419;
+}
+
+/* --- Estilos de ComposeTweet --- */
+.compose-tweet {
+  display: flex;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.compose-profile-pic {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.compose-input-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.compose-input {
+  border: none;
+  outline: none;
+  font-size: 20px;
+  resize: none;
+  min-height: 60px;
+  padding-top: 12px;
+  font-family: inherit;
+}
+
+.compose-input::placeholder {
+  color: #536471;
+}
+
+.compose-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.tweet-button {
+  background-color: #1d9bf0;
+  color: white;
+  border: none;
+  border-radius: 9999px;
+  padding: 10px 20px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tweet-button:hover {
+  background-color: #1a8cd8;
+}
+
+.tweet-button:disabled {
+  background-color: #8ecdf8;
+  cursor: default;
+}
+
+
+/* --- Estilos del BottomNav --- */
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  border-top: 1px solid #eee;
+  background-color: #fff;
+}
+
+.nav-icon {
+  width: 28px;
+  height: 28px;
+  fill: #0f1419;
+}
+.nav-icon.home-active {
+  fill: #1d9bf0;
+}
